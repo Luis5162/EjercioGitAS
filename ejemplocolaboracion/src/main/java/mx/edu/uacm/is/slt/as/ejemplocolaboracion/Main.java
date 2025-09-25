@@ -8,7 +8,7 @@ package mx.edu.uacm.is.slt.as.ejemplocolaboracion;
  *
  * @author nachintoch
  */
-public class Ejemplocolaboracion {
+public class Main {
 
     public static void main(String[] args) {
         System.out.println("Hello World!");
